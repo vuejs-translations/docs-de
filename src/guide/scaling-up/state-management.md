@@ -197,7 +197,7 @@ export const store = reactive({
 </div>
 
 :::tip
-Note the click handler uses `store.increment()` with parentheses - this is necessary to call the method with the proper `this` context since it's not a component method.
+Beachten Sie, dass der Klick-Handler `store.increment()` mit Klammern verwendet – dies ist notwendig, um die Methode mit dem richtigen `this`-Kontext aufzurufen, da es sich nicht um eine Komponentenmethode handelt.
 :::
 
 Although here we are using a single reactive object as a store, you can also share reactive state created using other [Reactivity APIs](/api/reactivity-core) such as `ref()` or `computed()`, or even return global state from a [Composable](/guide/reusability/composables):
