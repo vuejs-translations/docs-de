@@ -200,7 +200,7 @@ export const store = reactive({
 Beachten Sie, dass der Klick-Handler `store.increment()` mit Klammern verwendet – dies ist notwendig, um die Methode mit dem richtigen `this`-Kontext aufzurufen, da es sich nicht um eine Komponentenmethode handelt.
 :::
 
-Although here we are using a single reactive object as a store, you can also share reactive state created using other [Reactivity APIs](/api/reactivity-core) such as `ref()` or `computed()`, or even return global state from a [Composable](/guide/reusability/composables):
+Obwohl wir hier ein einzelnes reaktives Objekt als Speicher verwenden, kannst du auch reaktiven Zustand gemeinsam nutzen, der mit anderen [Reactivity-APIs](/api/reactivity-core) wie `ref()` oder `computed()` erstellt wurde, oder sogar globalen Zustand aus einem [Composable](/guide/reusability/composables) zurückgeben:
 
 ```js
 import { ref } from 'vue'
