@@ -219,7 +219,7 @@ export function useCount() {
 }
 ```
 
-The fact that Vue's reactivity system is decoupled from the component model makes it extremely flexible.
+Die Tatsache, dass das Reaktivitätssystem von Vue vom Komponentenmodell entkoppelt ist, macht es äußerst flexibel.
 
 ## SSR Considerations {#ssr-considerations}
 
